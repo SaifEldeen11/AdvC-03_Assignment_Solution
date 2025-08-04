@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AdvC#03_Assignment": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
