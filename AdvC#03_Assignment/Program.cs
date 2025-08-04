@@ -1,4 +1,5 @@
-﻿namespace AdvC_03_Assignment
+﻿// These Codes was made by Eng Saif :)
+namespace AdvC_03_Assignment
 {
     // Step 0. [Create Delegate]
     public delegate int StringFuncDelegate(string s);
