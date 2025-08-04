@@ -9,7 +9,7 @@ namespace AdvC_03_Assignment
     delegate string BookFunctionsDelegate(Book book);
     internal class LibiraryEngine
     {
-        public static void ProcessBooks(List<Book> books , BookFunctionsDelegate bookFunctionsDelegate) // Option 1
+        public static void ProcessBooks(List<Book> books , BookFunctionsDelegate bookFunctionsDelegate) // Option 1 User Defined delegate
         {
             foreach (Book B in books)
             {
